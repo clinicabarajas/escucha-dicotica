@@ -1,5 +1,5 @@
-import { TEST_LISTS } from './data.js?v=1.16';
-import { clinicalAge_ } from './report.js?v=1.16';
+import { TEST_LISTS } from './data.js?v=1.17';
+import { clinicalAge_ } from './report.js?v=1.17';
 
 export const MODES = ['Atención dividida','Atención focalizada - oído derecho','Atención focalizada - oído izquierdo'];
 

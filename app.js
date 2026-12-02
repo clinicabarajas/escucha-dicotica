@@ -1,7 +1,7 @@
-import { paperColumns } from './data.js?v=1.16';
-import { MODES, blankSession, calculate, calculateIntegrated, exampleSession, integratedReadiness } from './core.js?v=1.16';
-import { buildClinicalPdf_, buildIntegratedPdf_, clinicalNorm_ } from './report.js?v=1.16';
-import { APP_VERSION } from './version.js?v=1.16';
+import { paperColumns } from './data.js?v=1.17';
+import { MODES, blankSession, calculate, calculateIntegrated, exampleSession, integratedReadiness } from './core.js?v=1.17';
+import { buildClinicalPdf_, buildIntegratedPdf_, clinicalNorm_ } from './report.js?v=1.17';
+import { APP_VERSION } from './version.js?v=1.17';
 
 const $=id=>document.getElementById(id);
 document.querySelectorAll('[data-version]').forEach(el=>el.textContent=APP_VERSION);

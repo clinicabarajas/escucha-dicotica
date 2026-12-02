@@ -1,4 +1,4 @@
-# Escucha dicótica · Clínica Barajas · V1.16
+# Escucha dicótica · Clínica Barajas · V1.17
 
 Plantilla web del Test de Dígitos Dicóticos (TDD). Introduce las respuestas de cualquiera de las tres listas y descarga informes PDF A4 verticales. Permite generar cada informe con identidad de Clínica Barajas o en formato neutro, sin logo ni mención institucional.
 
@@ -54,6 +54,11 @@ Pruebas sin dependencias: `node --test core.test.js` (Node 20 o posterior). Veri
 El logotipo pertenece a Clínica Barajas. La referencia bibliográfica se conserva en la web y en cada informe. Si se activa el formato neutro, el PDF no incorpora el logo ni menciones institucionales.
 
 La ilustración de cerebro y oídos del Informe 04 fue aportada expresamente para este proyecto y se integra en el PDF sin conexiones externas.
+
+## V1.17
+
+- Igualado el nivel de los dígitos de la Lista 2 con las Listas 1 y 3. Con el tono de calibración a 0 VU, la voz de la Lista 2 quedaba unos 1,6 dB por encima de las otras dos (OD −6,3 dB y OI −5,9 dB respecto al tono, frente a −7,8 dB en las Listas 1 y 3). Ahora las tres listas quedan a −7,8 dB en ambos oídos.
+- El tono de calibración no cambia.
 
 ## V1.16
 
